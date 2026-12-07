@@ -12,3 +12,14 @@ Optional Input Variables
 
 Output Variables
 - `$AC_TEST_RESULT_PATH`: The directory where your Junit XML report will be written to
+
+## Running tests
+
+Unit tests use RSpec and the Ruby standard library only (no Gemfile or Bundler).
+
+```bash
+gem install rspec
+ruby test/test_main.rb
+```
+
+The run prints one line per test and a line coverage report for `main.rb` at the end. Tests never run Gradle, never use the network, and only write inside a temporary directory.
